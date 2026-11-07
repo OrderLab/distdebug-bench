@@ -211,3 +211,6 @@ results/
 # Paper reproduction
 traces/
 paper/out/
+
+.DS_Store
+*.swp
